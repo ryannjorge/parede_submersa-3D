@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parede Submersa 3D - Aquarismo Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome para ícones estilizados -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="../img/PS.png">
+</head>
+<body>
+
+    <!-- Cabeçalho / Navegação -->
+    <header>
+        <div class="container header-container">
+            <div class="logo-area">
+                <img src="../img/PS.png" alt="Parede Submersa 3D Logo" class="logo-img">
+                <span class="logo-text">Parede Submersa 3D</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#agendamento" class="btn-nav">Agendar Visita</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Hero (Banner Principal) -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-container">
+            <h1>Transforme seu espaço com uma <span class="highlight">Parede Submersa 3D</span></h1>
+            <p>Aquarismo profissional e projetos personalizados de alto padrão para residências e empresas.</p>
+            <a href="#form-agendamento" class="btn-primary">Solicitar Orçamento / Agendamento</a>
+        </div>
+    </section>
+
+    <!-- Seção Quem Somos / Sobre -->
+    <section id="sobre" class="about-section">
+        <div class="container">
+            <h2>Quem Somos?</h2>
+            <p>"Bem-Vindo a PAREDE SUBMERSA 3D, acreditamos que um aquário vai muito além de vidro e água, um refúgio vivo dentro de sua casa, trabalho ou ETC.
+            Especializado em projetos cenográficos ultrarealistas feitos em isopor (EPS),
+            unimos arte e técnicas para criar fundos que imitam perfeitamente formações rochosas.
+            Seja para habitat de água doce, salgada, terrário. Garantindo total segurança aos animais,
+            leveza na estrutura em um visual de tirar o fôlego."</p>
+
+            <p class="responsavel-text">Criador e Responsável: BRUNO JORGE.</p>
+        </div>
+    </section>
+
+    <!-- Seção Serviços / Diferenciais -->
+    <section id="servicos" class="services-section">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-fish card-icon"></i>
+                    <h3>Projetos Customizados</h3>
+                    <p>Transforme seu aquário em um ecossistema vivo esculpido sob medida.
+                    Otimize o ecossistema escondendo equipamentos proporcionando um visual hiper-realista.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-tools card-icon"></i>
+                    <h3>Instalação Profissional</h3>
+                    <p>Transformamos o EPS em obra de arte submersa,
+                    texturas inspiradas em rochas pensadas do início ao fim com materiais atóxicos de alta durabilidade.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-heart-pulse card-icon"></i>
+                    <h3>Pronto para transformar seu Aquário?</h3>
+                    <p>Cada projeto é único feito sob medida para seu Aquário/Tanque. Entre em contato e solicite seu orçamento personalizado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE CONTATO COM VÍDEO DE FUNDO -->
+    <section id="agendamento" class="contact-section">
+        <video autoplay loop muted playsinline class="contact-video">
+            <source src="../img/WhatsApp Video 2026-10-09 at 20.39.06.mp4" type="video/mp4">
+        </video>
+
+        <div class="contact-overlay"></div>
+
+        <div class="contact-content">
+            <h2>Agende seu projeto</h2>
+            <p>Conte-nos sua ideia e solicite um orçamento personalizado.</p>
+
+            <form id="form-agendamento" class="booking-form">
+                <div class="form-row-topo">
+                    <div class="form-group">
+                        <label for="nome">
+                            Nome Completo <span style="color: #ff4d4d;">*</span>
+                        </label>
+                        <input type="text" id="nome" required placeholder="Digite seu nome">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="whatsapp">
+                            WhatsApp / Telefone
+                            <span style="color: #ff4d4d;">*</span>
+                        </label>
+                        <input type="tel" id="whatsapp" required placeholder="(00) 00000-0000">
+                    </div>
+                </div>
+
+                <div class="form-group msg-group">
+                    <label for="mensagem">Detalhes para Encomenda:</label>
+                    <textarea id="mensagem" rows="4" placeholder="Transforme sua ideia em realidade agora, me mande as medidas do seu Aquário/Tanque..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    Enviar Solicitação por WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 Parede Submersa 3D. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/parede_submersa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/5511912081824" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript para Integração do Agendamento via WhatsApp -->
+    <script>
+        document.getElementById('form-agendamento').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const nome = document.getElementById('nome').value.trim();
+            const whatsapp = document.getElementById('whatsapp').value.trim();
+            const mensagem = document.getElementById('mensagem').value.trim();
+
+            const textoWhatsapp =
+                `Olá! Gostaria de realizar um orçamento.\n\n` +
+                `*Nome:* ${nome}\n` +
+                `*Detalhes:* ${mensagem || 'Não informado'}`;
+
+            const numeroTelefone = "5511912081824";
+            const urlWhatsapp = `https://wa.me/${numeroTelefone}?text=${encodeURIComponent(textoWhatsapp)}`;
+
+            window.open(urlWhatsapp, '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+</html>
